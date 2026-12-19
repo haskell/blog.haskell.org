@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="pele pele-flowchart" viewBox="0 0 1804 116" width="1804" height="116" style="max-width:100%;height:auto;--_bg:var(--pele-bg,#fff);--_fg:var(--pele-fg,#1f1f1f);--_m:var(--pele-muted,#6e6e6e);--_l:var(--pele-line,#1f1f1f);--_s:var(--pele-surface,#f3f3f3);--_a:var(--pele-surface-alt,#e6e6e6);--_b:var(--pele-border,#8a8a8a);--_c:var(--pele-accent,#5b7bd5);color:var(--_fg);--_r:var(--pele-radius,4px);--_fm:var(--pele-font-mono,ui-monospace, SFMono-Regular, &quot;Cascadia Code&quot;, &quot;IBM Plex Mono&quot;, &quot;Roboto Mono&quot;, &quot;DejaVu Sans Mono&quot;, &quot;Liberation Mono&quot;, Menlo, Monaco, &quot;Consolas&quot;, &quot;Source Code Pro&quot;, monospace);font:16px sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;font-family:var(--pele-font,-apple-system, BlinkMacSystemFont, &quot;Inter Variable&quot;, Inter, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif)" fill="var(--_fg)" role="graphics-document document" aria-roledescription="flowchart">
+  <g class="pele-clusters">
+    <g class="pele-cluster" data-id="subGraph1">
+      <rect x="920.73" y="8" width="874.92" height="100" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-cluster-label" fill="var(--_m)" x="962.13" y="33.6" text-anchor="middle">Module 2</text>
+    </g>
+    <g class="pele-cluster" data-id="subGraph0">
+      <rect x="8" y="8" width="876.73" height="100" fill="var(--_a)" fill-opacity="0.5" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-cluster-label" fill="var(--_m)" x="47.77" y="33.6" text-anchor="middle">Module 1</text>
+    </g>
+  </g>
+  <g class="pele-edges" fill="none" stroke="var(--_l)" stroke-linecap="round">
+    <g class="pele-edge" data-id="L_A_B_0">
+      <path d="M247.6,72L276.6,72"/>
+      <path class="pele-marker" d="M283.6,72L275.6,75.36L275.6,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_B_C_0">
+      <path d="M426.07,72L455.07,72"/>
+      <path class="pele-marker" d="M462.07,72L454.07,75.36L454.07,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_C_D_0">
+      <path d="M652.6,72L681.6,72"/>
+      <path class="pele-marker" d="M688.6,72L680.6,75.36L680.6,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_D_E_0">
+      <path d="M852.73,72L945.73,72"/>
+      <path class="pele-marker" d="M952.73,72L944.73,75.36L944.73,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_E_F_0">
+      <path d="M1178.52,72L1207.52,72"/>
+      <path class="pele-marker" d="M1214.52,72L1206.52,75.36L1206.52,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_F_G_0">
+      <path d="M1356.98,72L1385.98,72"/>
+      <path class="pele-marker" d="M1392.98,72L1384.98,75.36L1384.98,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+    <g class="pele-edge" data-id="L_G_H_0">
+      <path d="M1583.52,72L1612.52,72"/>
+      <path class="pele-marker" d="M1619.52,72L1611.52,75.36L1611.52,68.64Z" fill="var(--_l)" stroke="none"/>
+    </g>
+  </g>
+  <g class="pele-nodes">
+    <g class="pele-node pele-shape-rect" data-id="A" transform="translate(133.8,72)">
+      <rect x="-113.8" y="-24" width="227.6" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Typechecking Signatures</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="B" transform="translate(354.83,72)">
+      <rect x="-71.23" y="-24" width="142.47" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Typechecking</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="C" transform="translate(557.33,72)">
+      <rect x="-95.27" y="-24" width="190.53" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Core to Core passes</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="D" transform="translate(770.67,72)">
+      <rect x="-82.07" y="-24" width="164.13" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Code Generation</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="E" transform="translate(1065.63,72)">
+      <rect x="-112.89" y="-24" width="225.78" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Typechecking signatures</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="F" transform="translate(1285.75,72)">
+      <rect x="-71.23" y="-24" width="142.47" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Typechecking</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="G" transform="translate(1488.25,72)">
+      <rect x="-95.27" y="-24" width="190.53" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Core to Core passes</text>
+    </g>
+    <g class="pele-node pele-shape-rect" data-id="H" transform="translate(1701.58,72)">
+      <rect x="-82.07" y="-24" width="164.13" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"/>
+      <text class="pele-label" x="0" y="5.6" text-anchor="middle">Code Generation</text>
+    </g>
+  </g>
+</svg>
