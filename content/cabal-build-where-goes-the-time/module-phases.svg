@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="278" viewBox="0 0 1100 278" role="img" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
+<title>Data.Vector.Generic, 9.46 s</title>
+<rect width="1100" height="278" fill="#fff"/>
+<text x="550.0" y="28" text-anchor="middle" font-size="18" font-weight="bold">Data.Vector.Generic, 9.46 s</text>
+<rect x="0" y="52" width="1100" height="24" fill="#eceff4"/>
+<rect x="0" y="172" width="1100" height="24" fill="#eceff4"/>
+<path d="M147.0 52V244" stroke="#d4d8df"/><text x="147.0" y="264" text-anchor="middle" font-size="12" fill="#555">00.000</text>
+<path d="M239.8 52V244" stroke="#d4d8df"/><text x="239.8" y="264" text-anchor="middle" font-size="12" fill="#555">01.000</text>
+<path d="M332.6 52V244" stroke="#d4d8df"/><text x="332.6" y="264" text-anchor="middle" font-size="12" fill="#555">02.000</text>
+<path d="M425.4 52V244" stroke="#d4d8df"/><text x="425.4" y="264" text-anchor="middle" font-size="12" fill="#555">03.000</text>
+<path d="M518.2 52V244" stroke="#d4d8df"/><text x="518.2" y="264" text-anchor="middle" font-size="12" fill="#555">04.000</text>
+<path d="M611.0 52V244" stroke="#d4d8df"/><text x="611.0" y="264" text-anchor="middle" font-size="12" fill="#555">05.000</text>
+<path d="M703.8 52V244" stroke="#d4d8df"/><text x="703.8" y="264" text-anchor="middle" font-size="12" fill="#555">06.000</text>
+<path d="M796.5 52V244" stroke="#d4d8df"/><text x="796.5" y="264" text-anchor="middle" font-size="12" fill="#555">07.000</text>
+<path d="M889.3 52V244" stroke="#d4d8df"/><text x="889.3" y="264" text-anchor="middle" font-size="12" fill="#555">08.000</text>
+<path d="M982.1 52V244" stroke="#d4d8df"/><text x="982.1" y="264" text-anchor="middle" font-size="12" fill="#555">09.000</text>
+<text x="10" y="68" font-weight="bold">.hi+.o</text>
+<text x="137" y="92" text-anchor="end">Frontend</text><rect x="147.0" y="80" width="17.6" height="16" rx="2" fill="#5b84c4"/><text x="170.6" y="92" font-size="12">190 ms</text>
+<text x="137" y="116" text-anchor="end">Core2Core</text><rect x="164.6" y="104" width="662.6" height="16" rx="2" fill="#5b84c4"/><text x="833.3" y="116" font-size="12">7141 ms</text>
+<text x="137" y="140" text-anchor="end">Core2Stg static</text><rect x="827.3" y="128" width="25.7" height="16" rx="2" fill="#5b84c4"/><text x="859.0" y="140" font-size="12">277 ms</text>
+<text x="137" y="164" text-anchor="end">Core2Stg dynamic</text><rect x="923.5" y="152" width="20.8" height="16" rx="2" fill="#5b84c4"/><text x="950.3" y="164" font-size="12">224 ms</text>
+<text x="10" y="188" font-weight="bold">.o only</text>
+<text x="137" y="212" text-anchor="end">CodeGen static</text><rect x="853.0" y="200" width="70.5" height="16" rx="2" fill="#5b84c4"/><text x="929.5" y="212" font-size="12">760 ms</text>
+<text x="137" y="236" text-anchor="end">CodeGen dynamic</text><rect x="944.3" y="224" width="80.7" height="16" rx="2" fill="#5b84c4"/><text x="1031.0" y="236" font-size="12">870 ms</text>
+</svg>
