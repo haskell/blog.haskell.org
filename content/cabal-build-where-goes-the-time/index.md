@@ -60,7 +60,7 @@ soon as the interface is fully known.
 
 There is work towards this end on [ghc/ghc!17074](
 https://gitlab.haskell.org/ghc/ghc/-/merge_requests/17074) that would shorten
-the critical path by the _Core2Stg_ and _CodeGen_ phases towards the end.
+the critical path by the *Core2Stg* and *CodeGen* phases towards the end.
 
 It's at the slop stage for now, but I got the idea from staring at the code for
 six years so I'm confident it will work out!
@@ -93,9 +93,7 @@ Today:
 
 <img src="sequential-pipeline.svg" alt="Sequential compiler phases" width=800px>
 
-
 Parallel CodeGen Pipeline:
-
 
 <img src="parallel-codegen-pipeline.svg" alt="Sequential compiler phases" width=800px>
 
@@ -118,7 +116,7 @@ is being used (or -j passed as GHC option explicitly).
 However packages that depend on each other are being built one after another by
 cabal invoking `ghc --make` once per package:
 
-<img src="one-make-call.svg" alt="Packages built serially" width=600px>
+<img src="two-make-calls.svg" alt="Packages built sequentially" width=600px>
 
 However Data.MonoTraversable doesn't even depend on anything from vector-algorithms.
 So could be compiled in parallel to the rest of vector. That seems like an easy win!
@@ -130,9 +128,9 @@ There are basically two ideas to tackle this going around:
 * Use `ghc -M` to figure out dependencies across packages. Then have some external
   tool invoke `ghc` one way or another based on the GHC-provided information.
 
-The benefit is *generally* comparable. Here is the above but using multiple home units:
+The benefits of these two techniques are *generally* comparable. Here is the above but using multiple home units:
 
-<img src="two-make-calls.svg" alt="Packages built intertwined" width=600px>
+<img src="one-make-call.svg" alt="Packages built in parallel" width=600px>
 
 We don't really do any more work here! We just do it in parallel, and it means we finish about 20% or so earlier.
 
@@ -157,7 +155,7 @@ The other kind of caching is a bit different. Remember the mention of "Module
 interfaces" from earlier? These are typically written to disk as `.hi` files.
 And then loaded by GHC on demand, decoded and used in their decoded form.
 
-With a so-called _persistent worker_ you get an executable that keeps them
+With a so-called *persistent worker* you get an executable that keeps them
 in process memory in their decoded form across builds. This means any new
 compilation will avoid the disk load, the decoding step, and can re-use them
 immediately.

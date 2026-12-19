@@ -1,40 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="566" viewBox="0 0 1100 566" role="img" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
-<title>One ghc --make -j8 -A64m call, two home units, 23.3 s</title>
+<title>Two ghc --make -j8 -A64m calls, 33.0 s</title>
 <rect width="1100" height="566" fill="#fff"/>
-<text x="550.0" y="28" text-anchor="middle" font-size="18" font-weight="bold">One ghc --make -j8 -A64m call, two home units, 23.3 s</text>
+<text x="550.0" y="28" text-anchor="middle" font-size="18" font-weight="bold">Two ghc --make -j8 -A64m calls, 33.0 s</text>
 <rect x="301" y="46" width="14" height="12" rx="2" fill="#c8452f"/><text x="321" y="57">critical path</text>
 <rect x="421" y="46" width="14" height="12" rx="2" fill="#5b84c4"/><text x="441" y="57">other</text>
 <rect x="0" y="76" width="1100" height="24" fill="#eceff4"/>
 <rect x="0" y="364" width="1100" height="24" fill="#eceff4"/>
 <path d="M301.0 76V532" stroke="#d4d8df"/><text x="301.0" y="552" text-anchor="middle" font-size="12" fill="#555">00:00</text>
-<path d="M363.8 76V532" stroke="#d4d8df"/><text x="363.8" y="552" text-anchor="middle" font-size="12" fill="#555">00:02</text>
-<path d="M426.6 76V532" stroke="#d4d8df"/><text x="426.6" y="552" text-anchor="middle" font-size="12" fill="#555">00:04</text>
-<path d="M489.5 76V532" stroke="#d4d8df"/><text x="489.5" y="552" text-anchor="middle" font-size="12" fill="#555">00:06</text>
-<path d="M552.3 76V532" stroke="#d4d8df"/><text x="552.3" y="552" text-anchor="middle" font-size="12" fill="#555">00:08</text>
-<path d="M615.1 76V532" stroke="#d4d8df"/><text x="615.1" y="552" text-anchor="middle" font-size="12" fill="#555">00:10</text>
-<path d="M677.9 76V532" stroke="#d4d8df"/><text x="677.9" y="552" text-anchor="middle" font-size="12" fill="#555">00:12</text>
-<path d="M740.7 76V532" stroke="#d4d8df"/><text x="740.7" y="552" text-anchor="middle" font-size="12" fill="#555">00:14</text>
-<path d="M803.5 76V532" stroke="#d4d8df"/><text x="803.5" y="552" text-anchor="middle" font-size="12" fill="#555">00:16</text>
-<path d="M866.4 76V532" stroke="#d4d8df"/><text x="866.4" y="552" text-anchor="middle" font-size="12" fill="#555">00:18</text>
-<path d="M929.2 76V532" stroke="#d4d8df"/><text x="929.2" y="552" text-anchor="middle" font-size="12" fill="#555">00:20</text>
-<path d="M992.0 76V532" stroke="#d4d8df"/><text x="992.0" y="552" text-anchor="middle" font-size="12" fill="#555">00:22</text>
-<text x="10" y="92" font-weight="bold">vector-algorithms</text>
-<text x="291" y="116" text-anchor="end">1 Data.Vector.Algorithms.Common</text><rect x="306.1" y="104" width="8.3" height="16" rx="2" fill="#5b84c4"/><text x="320.3" y="116" font-size="12">0.26 s</text>
-<text x="291" y="140" text-anchor="end">2 Data.Vector.Algorithms.Search</text><rect x="315.3" y="128" width="15.7" height="16" rx="2" fill="#5b84c4"/><text x="337.0" y="140" font-size="12">0.50 s</text>
-<text x="291" y="164" text-anchor="end">3 Data.Vector.Algorithms.Radix</text><rect x="315.3" y="152" width="32.4" height="16" rx="2" fill="#5b84c4"/><text x="353.7" y="164" font-size="12">1.03 s</text>
-<text x="291" y="188" text-anchor="end">4 Data.Vector.Algorithms.Optimal</text><rect x="315.3" y="176" width="9.9" height="16" rx="2" fill="#5b84c4"/><text x="331.1" y="188" font-size="12">0.31 s</text>
-<text x="291" y="212" text-anchor="end">5 Data.Vector.Algorithms.Heap</text><rect x="325.7" y="200" width="150.1" height="16" rx="2" fill="#5b84c4"/><text x="481.8" y="212" font-size="12">4.78 s</text>
-<text x="291" y="236" text-anchor="end">6 Data.Vector.Algorithms.Insertion</text><rect x="325.7" y="224" width="12.8" height="16" rx="2" fill="#5b84c4"/><text x="344.5" y="236" font-size="12">0.41 s</text>
-<text x="291" y="260" text-anchor="end">7 Data.Vector.Algorithms.AmericanFlag</text><rect x="338.9" y="248" width="67.3" height="16" rx="2" fill="#5b84c4"/><text x="412.2" y="260" font-size="12">2.14 s</text>
-<text x="291" y="284" text-anchor="end">8 Data.Vector.Algorithms.Merge</text><rect x="338.9" y="272" width="35.5" height="16" rx="2" fill="#5b84c4"/><text x="380.4" y="284" font-size="12">1.13 s</text>
-<text x="291" y="308" text-anchor="end">9 Data.Vector.Algorithms.Tim</text><rect x="338.9" y="296" width="357.5" height="16" rx="2" fill="#5b84c4"/><text x="702.4" y="308" font-size="12">11.38 s</text>
-<text x="291" y="332" text-anchor="end">10 Data.Vector.Algorithms.Intro</text><rect x="481.0" y="320" width="205.6" height="16" rx="2" fill="#5b84c4"/><text x="692.6" y="332" font-size="12">6.55 s</text>
-<text x="291" y="356" text-anchor="end">11 Data.Vector.Algorithms</text><rect x="710.3" y="344" width="19.7" height="16" rx="2" fill="#5b84c4"/><text x="735.9" y="356" font-size="12">0.63 s</text>
-<text x="10" y="380" font-weight="bold">mono-traversable</text>
-<text x="291" y="404" text-anchor="end">12 Data.MonoTraversable</text><rect x="306.1" y="392" width="397.6" height="16" rx="2" fill="#c8452f"/><text x="709.7" y="404" font-size="12">12.66 s</text>
-<text x="291" y="428" text-anchor="end">13 Paths_mono_traversable</text><rect x="306.1" y="416" width="1.5" height="16" rx="2" fill="#5b84c4"/><text x="313.6" y="428" font-size="12">0.04 s</text>
-<text x="291" y="452" text-anchor="end">14 Data.Sequences</text><rect x="711.8" y="440" width="293.2" height="16" rx="2" fill="#c8452f"/><text x="1011.0" y="452" font-size="12">9.34 s</text>
-<text x="291" y="476" text-anchor="end">15 Data.MonoTraversable.Unprefixed</text><rect x="711.8" y="464" width="1.8" height="16" rx="2" fill="#5b84c4"/><text x="719.6" y="476" font-size="12">0.06 s</text>
-<text x="291" y="500" text-anchor="end">16 Data.Containers</text><rect x="711.8" y="488" width="43.1" height="16" rx="2" fill="#5b84c4"/><text x="760.9" y="500" font-size="12">1.37 s</text>
-<text x="291" y="524" text-anchor="end">17 Data.NonNull</text><rect x="1011.5" y="512" width="13.5" height="16" rx="2" fill="#c8452f"/><text x="1031.0" y="524" font-size="12">0.43 s</text>
+<path d="M411.5 76V532" stroke="#d4d8df"/><text x="411.5" y="552" text-anchor="middle" font-size="12" fill="#555">00:05</text>
+<path d="M522.0 76V532" stroke="#d4d8df"/><text x="522.0" y="552" text-anchor="middle" font-size="12" fill="#555">00:10</text>
+<path d="M632.5 76V532" stroke="#d4d8df"/><text x="632.5" y="552" text-anchor="middle" font-size="12" fill="#555">00:15</text>
+<path d="M743.0 76V532" stroke="#d4d8df"/><text x="743.0" y="552" text-anchor="middle" font-size="12" fill="#555">00:20</text>
+<path d="M853.5 76V532" stroke="#d4d8df"/><text x="853.5" y="552" text-anchor="middle" font-size="12" fill="#555">00:25</text>
+<path d="M963.9 76V532" stroke="#d4d8df"/><text x="963.9" y="552" text-anchor="middle" font-size="12" fill="#555">00:30</text>
+<text x="10" y="92" font-weight="bold">vector-algorithms (12.6 s)</text>
+<text x="291" y="116" text-anchor="end">1 Data.Vector.Algorithms.Common</text><rect x="305.2" y="104" width="5.3" height="16" rx="2" fill="#c8452f"/><text x="316.5" y="116" font-size="12">0.24 s</text>
+<text x="291" y="140" text-anchor="end">2 Data.Vector.Algorithms.Search</text><rect x="311.5" y="128" width="12.7" height="16" rx="2" fill="#5b84c4"/><text x="330.2" y="140" font-size="12">0.58 s</text>
+<text x="291" y="164" text-anchor="end">3 Data.Vector.Algorithms.Optimal</text><rect x="311.5" y="152" width="10.2" height="16" rx="2" fill="#c8452f"/><text x="327.7" y="164" font-size="12">0.46 s</text>
+<text x="291" y="188" text-anchor="end">4 Data.Vector.Algorithms.Radix</text><rect x="311.5" y="176" width="23.1" height="16" rx="2" fill="#5b84c4"/><text x="340.7" y="188" font-size="12">1.05 s</text>
+<text x="291" y="212" text-anchor="end">5 Data.Vector.Algorithms.Insertion</text><rect x="322.1" y="200" width="6.7" height="16" rx="2" fill="#5b84c4"/><text x="334.8" y="212" font-size="12">0.30 s</text>
+<text x="291" y="236" text-anchor="end">6 Data.Vector.Algorithms.Heap</text><rect x="322.1" y="224" width="100.6" height="16" rx="2" fill="#c8452f"/><text x="428.7" y="236" font-size="12">4.55 s</text>
+<text x="291" y="260" text-anchor="end">7 Data.Vector.Algorithms.Merge</text><rect x="330.5" y="248" width="22.2" height="16" rx="2" fill="#5b84c4"/><text x="358.7" y="260" font-size="12">1.01 s</text>
+<text x="291" y="284" text-anchor="end">8 Data.Vector.Algorithms.Tim</text><rect x="330.5" y="272" width="229.2" height="16" rx="2" fill="#5b84c4"/><text x="565.7" y="284" font-size="12">10.37 s</text>
+<text x="291" y="308" text-anchor="end">9 Data.Vector.Algorithms.AmericanFlag</text><rect x="330.5" y="296" width="47.0" height="16" rx="2" fill="#5b84c4"/><text x="383.5" y="308" font-size="12">2.12 s</text>
+<text x="291" y="332" text-anchor="end">10 Data.Vector.Algorithms.Intro</text><rect x="425.9" y="320" width="131.9" height="16" rx="2" fill="#c8452f"/><text x="563.8" y="332" font-size="12">5.97 s</text>
+<text x="291" y="356" text-anchor="end">11 Data.Vector.Algorithms</text><rect x="562.7" y="344" width="12.3" height="16" rx="2" fill="#c8452f"/><text x="581.0" y="356" font-size="12">0.56 s</text>
+<text x="10" y="380" font-weight="bold">mono-traversable (20.2 s)</text>
+<text x="291" y="404" text-anchor="end">12 Paths_mono_traversable</text><rect x="585.4" y="392" width="4.2" height="16" rx="2" fill="#5b84c4"/><text x="595.6" y="404" font-size="12">0.19 s</text>
+<text x="291" y="428" text-anchor="end">13 Data.MonoTraversable</text><rect x="585.4" y="416" width="208.1" height="16" rx="2" fill="#c8452f"/><text x="799.5" y="428" font-size="12">9.42 s</text>
+<text x="291" y="452" text-anchor="end">14 Data.MonoTraversable.Unprefixed</text><rect x="799.1" y="440" width="1.5" height="16" rx="2" fill="#5b84c4"/><text x="806.6" y="452" font-size="12">0.05 s</text>
+<text x="291" y="476" text-anchor="end">15 Data.Containers</text><rect x="799.1" y="464" width="27.0" height="16" rx="2" fill="#5b84c4"/><text x="832.1" y="476" font-size="12">1.22 s</text>
+<text x="291" y="500" text-anchor="end">16 Data.Sequences</text><rect x="799.1" y="488" width="213.3" height="16" rx="2" fill="#c8452f"/><text x="1018.4" y="500" font-size="12">9.65 s</text>
+<text x="291" y="524" text-anchor="end">17 Data.NonNull</text><rect x="1016.8" y="512" width="8.2" height="16" rx="2" fill="#c8452f"/><text x="1031.0" y="524" font-size="12">0.37 s</text>
 </svg>
