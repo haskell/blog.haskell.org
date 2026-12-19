@@ -104,10 +104,10 @@ Parallel Typechecking and CodeGen Pipeline:
 <img src="parallel-typechecking-codegen-pipeline.svg" alt="Sequential compiler phases" width=800px>
 
 
-Take now of how much each phase takes, and therefore how much of a win pipelining
-is, depends heavily on your application. For the `attoparsec` example the win
-from typechecking would be less than 5%. However for a type heavy application it
-can be far higher!
+Take now of how much each phase takes, and therefore how much of a win
+pipelining is, depends heavily on your application. For the `attoparsec` example
+the win from typechecking would be less than 5%. However for a type heavy
+application, such as a web server using Servant, it can be far higher!
 
 ## Package dependencies
 
